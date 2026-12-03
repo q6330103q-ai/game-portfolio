@@ -6,7 +6,7 @@
   const MOTION_KEY = 'gp-motion';
   const reduceMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
   const SECTIONS = ['intro', 'work', 'development', 'media', 'notes'];
-  const DEFAULT_ID = 'necro-climb';
+  const DEFAULT_ID = 'trinity';
   const CAT_ALL = 'all';
   const CAT_FINAL = 'final';
   const SITE_TITLE = '김준식 — 게임 포트폴리오';
