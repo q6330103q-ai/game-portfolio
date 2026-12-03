@@ -26,7 +26,7 @@ window.PORTFOLIO = {
         {src:'media/trinity-film-cathedral.webp',alt:'스테인드글라스 빛줄기가 드는 고딕 성당 전경',caption:'렌더·시네마틱 · 데모 필름 TRINITY(11.26) 4K 스틸, VARCO 소품과 절차 생성 성당'}
       ],
       videos:[
-        {src:'media/trinity-ascent-highlights.mp4',poster:'media/trinity-ascent-highlights.webp',title:'TRINITY ASCENT · 9개 맵 하이라이트',caption:'12.03 Windows 빌드 · 보통 난이도 봇 자동 조작 실행의 실제 게임 화면 녹화에서 9개 구간을 2초씩 발췌(설산은 같은 날 카메라 수정 빌드의 단독 봇 실행) · 18초 · 무음'},
+        {src:'media/trinity-ascent-highlights.mp4',poster:'media/trinity-ascent-highlights.webp',title:'TRINITY ASCENT · 9개 맵 하이라이트',caption:'12.03 Windows 빌드 · 보통 난이도 봇 자동 조작 실행의 실제 게임 화면 녹화에서 9개 구간을 2초씩 발췌(설산은 같은 날 카메라 수정 빌드의 단독 봇 실행, F1 레이스는 말 애니메이션 개선 후 자동 주행 실행 녹화) · 18초 · 무음'},
         {src:'media/trinity-film.mp4',poster:'media/trinity-film.webp',title:'TRINITY 데모 필름 발췌',caption:'렌더·시네마틱 · 11.26 TRINITY 99초 4K 필름에서 격납고·성당·도시 장면 발췌 · JunReal 렌더 · 18초 · 무음'}
       ]
     },
